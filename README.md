@@ -2,9 +2,9 @@
 
 ![license](https://img.shields.io/badge/license-MIT-blue.svg)
 ![pi](https://img.shields.io/badge/pi--coding--agent-extension-8b7bff.svg)
-![tests](https://img.shields.io/badge/tests-passing-5cd6a8.svg)
+[![CI](https://github.com/inde3d100/pi-git-branch-switcher/actions/workflows/ci.yml/badge.svg)](https://github.com/inde3d100/pi-git-branch-switcher/actions/workflows/ci.yml)
 
-A small **[Pi coding-agent](https://github.com/earendil-works/pi-coding-agent)** extension that lets you **switch, list, and create Git branches** from a slash command — without leaving your session.
+A small **[Pi coding-agent](https://github.com/earendil-works/pi)** extension that lets you **switch, list, and create Git branches** from a slash command — without leaving your session.
 
 It surfaces the current branch and working-tree status, shows an interactive branch picker, and guards against losing uncommitted changes (refuse / stash / proceed) before switching.
 
@@ -49,7 +49,7 @@ When the tree is dirty, the picker offers three safe paths: **Cancel**, **Switch
 
 ## Requirements
 
-- [Pi coding agent](https://github.com/earendil-works/pi-coding-agent)
+- [Pi coding agent](https://github.com/earendil-works/pi)
 - Git on `$PATH`, invoked from inside a Git repository
 
 ## Develop
@@ -75,8 +75,10 @@ pi-git-branch-switcher/
 ├── core.cjs                # branch/status parsers + formatters (no I/O)
 ├── index.ts                # Pi command registration + git interaction
 ├── package.json            # pi extension manifest + scripts
+├── .gitignore
 ├── LICENSE
 ├── CHANGELOG.md
+├── CONTRIBUTING.md
 └── README.md
 ```
 
