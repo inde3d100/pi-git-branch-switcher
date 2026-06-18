@@ -1,0 +1,31 @@
+{
+  "name": "pi-git-branch-switcher",
+  "version": "1.0.0",
+  "description": "Pi coding-agent extension: switch, list, and create Git branches from a slash command inside any repository during a session.",
+  "license": "MIT",
+  "author": "inde3d100",
+  "keywords": [
+    "pi",
+    "pi-coding-agent",
+    "pi-extension",
+    "git",
+    "branch",
+    "switch",
+    "cli"
+  ],
+  "private": true,
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "scripts": {
+    "test": "node test/core.test.cjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/inde3d100/pi-git-branch-switcher.git"
+  },
+  "homepage": "https://github.com/inde3d100/pi-git-branch-switcher#readme",
+  "bugs": {
+    "url": "https://github.com/inde3d100/pi-git-branch-switcher/issues"
+  }
+}
